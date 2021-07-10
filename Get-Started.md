@@ -4,5 +4,5 @@
 After you install the element5js, you can use it for you application.
 ### Prerequirements
 * Since the element5js use NodeJS technology, you must be setup the [NodeJS](https://nodejs.org).
-* The bundle more simple. We recommendation to use the [Parcel](http://parceljs.org){:target="_blank"}. You can install it at here.
+* The bundle more simple. We recommendation to use the [Parcel](http://parceljs.org). You can install it at here.
 
