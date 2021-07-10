@@ -1,1 +1,1 @@
-Copyright &copy; 2010-2021
+Bapquad Games since 2015
