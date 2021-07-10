@@ -1,1 +1,1 @@
-# [[Home]](https://github.com/Bapquad/element5/wiki) > **Working with DOM**
+[[Home]](https://github.com/Bapquad/element5/wiki) > **Working with DOM**
