@@ -1,7 +1,8 @@
 *element5 is a javascript library which allows developer to create an application base on web flatform includes HTML5, CSS3 and Javascript. element5.js is whole free, you can download and start a web app.*
 
 ## Table of contents
-[[Get Started](https://github.com/Bapquad/element5/wiki/Get-Started)]
+[Get Started](https://github.com/Bapquad/element5/wiki/Get-Started)
+***
 [Working with DOM]((https://github.com/bapquad))
 ***
 [Constructing the StyleSheet]((https://github.com/bapquad))
@@ -20,5 +21,13 @@
 ***
 [Opening a Websocket]((https://github.com/bapquad))
 ***
-
-
+[Working with Storage]((https://github.com/bapquad))
+***
+[Checking User Agent]((https://github.com/bapquad))
+***
+[Working with GPS]((https://github.com/bapquad))
+***
+[Working with Router]((https://github.com/bapquad))
+***
+[Playing the Stream]((https://github.com/bapquad))
+***
