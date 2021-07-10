@@ -1,1 +1,1 @@
-[Testlink](https://github.com/caremjs)
+Copyright &copy; 2010-2021
