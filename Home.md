@@ -16,3 +16,14 @@
 * *[Working with GPS](https://github.com/bapquad)*
 * *[Working with Router](https://github.com/bapquad)*
 * *[Playing the Stream](https://github.com/bapquad)*
+
+* `element5` - Manipulating with DOM elements
+* `style5` - Manipulating with the stylesheets
+* `timeline5` - Create new timeline for animation
+* `motion5` - Create anime elements
+* `media5` - Working with camera and microphone
+* `request5` - Create AJAX Request
+* `bom5` - Manipulating with BOM elements
+* `store5` - Working data storage on web technology
+* `geo5` - Working with GPS on web technology
+* `solution5` - Solutions and other utilities
