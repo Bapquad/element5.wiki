@@ -12,7 +12,7 @@ Let's create the first application, you types the following command into your te
 ```
 npm init -y
 ```
-Then, the node generates the package.json into your folder. Let's open it on your editor and change the script section like as following.
+Then, the nodejs generates the *package.json* file into your folder. Let's open it on your editor and change the `script` section like as following.
 ```javascript
 {
   "scripts": {
