@@ -9,7 +9,7 @@
 
 ## Storing Data with Cookie
 ### Open the datastorage
-First you neet to open the data storage by using
+First you need to open the data storage by using
 ```javascript
 let ds = store5.open("cookie_ds");
 ```
@@ -70,7 +70,7 @@ $("#wrapper").text("Name: " + record.getValue());
 ```
 ## Storing Data with IndexDB
 ### Create the data schema
-Like as data storage of back-end server, we need to setup a schema.
+Like as data storage in a back-end server, we need to setup a schema.
 ```javascript
 let score = {
   name: "scores",
