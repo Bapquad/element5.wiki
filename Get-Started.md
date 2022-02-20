@@ -21,7 +21,7 @@ Then, the node generates the package.json into your folder. Let's open it on you
   }
 }
 ```
-Save and close the package.json file.
+Save and close the *package.json* file.
 
 Next, you create the index.html file like as following.
 ```html
