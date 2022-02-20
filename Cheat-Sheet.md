@@ -1,0 +1,44 @@
+# Namespace `element5`
+> *Manipulating with DOM elements.*
+## Parameters
+* `target:string` a selector string. If selected DOM elements isn't exist, it creates DOM elements.
+* `limit:number` number of DOM elements would be created. If selected DOM elements isn't exist, it creates DOM elements with this param. It is 10 value defaultly.
+### Return
+Retrieves exist DOM elements or if it doesn't exist, creates and returns DOM elements.
+### Example
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let dom = $("#wrapper");
+
+// Print the dom
+console.log(dom);
+```
+### Functions
+***
+#### Function `Create`
+`Create(selector:string)` - Create new a DOM element.
+##### Return
+Returns the DOM element.
+##### Example
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let header = $.create("div#header");
+
+// Print the created DOM
+console.log(header);
+```
+
+
+
+
+# Namespace `style5`
+# Namespace `timeline5`
+# Namespace `motion5`
+# Namespace `media5`
+# Namespace `request5`
+# Namespace `bom5`
+# Namespace `store5`
+# Namespace `geo5`
+# Namespace `solution5`
