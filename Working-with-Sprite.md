@@ -1,6 +1,6 @@
 [[Home]](https://github.com/Bapquad/element5/wiki/) > **Working with Sprite**
 > *This content we learn how to work with a sprite.*
-## Creates the sprite animation
+## Create the sprite animation
 You can create the sprite animation with the `motion5` package.
 ```javascript
 import {element5 as $, motion5} from '@bapquad/element5'
