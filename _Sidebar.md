@@ -2,7 +2,7 @@
 * *[Get Started](https://github.com/Bapquad/element5/wiki/Get-Started)*
 * *[Working with DOM](https://github.com/bapquad/element5/wiki/Working-with-DOM)*
 * *[Constructing the StyleSheet](https://github.com/bapquad/element5/wiki/Constructing-the-Stylesheet)*
-* *[Working with Sprite](https://github.com/bapquad/element5/wiki)*
+* *[Working with Sprite](https://github.com/bapquad/element5/wiki/Working-with-Sprite)*
 * *[Working with Timeline](https://github.com/bapquad/element5/wiki)*
 * *[Working with Scroll](https://github.com/bapquad/element5/wiki)*
 * *[Working with Camera](https://github.com/bapquad/element5/wiki)*
