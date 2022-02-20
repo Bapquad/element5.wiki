@@ -123,7 +123,50 @@ let dom = $.create("header#header");
 
 dom.sayHello();
 ```
+***
+### Climb Modifiers
+Climbing the tree of DOM elements
+#### `Find`
+Finds the elements which be inside.
 
+**Parameter**
+* `selector:string` - A selector string for searching. Required
+
+**Return**
+
+Returns the DOM element(s).
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let result = el.Find(".menu-item");
+
+// Print the find result
+console.log(result);
+```
+***
+#### `FirstChild`
+Finds the first children element of DOM element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the DOM element(s).
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let dom = el.FirstChild();
+
+// Print the first child
+console.log(dom);
+```
 
 
 
