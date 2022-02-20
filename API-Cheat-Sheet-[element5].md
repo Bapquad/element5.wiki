@@ -169,7 +169,7 @@ console.log(dom);
 ```
 ***
 #### `Next`
-Retrieves the next sibling dom element.
+Retrieves the next sibling DOM element.
 
 **Parameter**
 * Has no parameter.
