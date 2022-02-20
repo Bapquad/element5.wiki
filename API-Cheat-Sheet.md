@@ -35,6 +35,44 @@ let header = $.create("div#header");
 // Print the created DOM
 console.log(header);
 ```
+#### Function `GetBody`
+`GetBody()` - Receives the body element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the DOM element of body tag.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let body = $.GetBody();
+
+// Print the body element
+console.log(body);
+```
+#### Function `GetWindow`
+`GetWindow()` - Retrieves the window element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the window object.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let wind = $.GetWindow();
+
+// Print the window object
+console.log(wind);
+```
 
 
 
