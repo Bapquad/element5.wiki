@@ -1,16 +1,5 @@
 [[Home]](https://github.com/Bapquad/element5/wiki/) > **Working with GPS**
 > *This content learn how to work with GPS and Geo in Element5JS API.*
-### Using Google Map API
-For run this guide we need to setup the `google-map` package.
-
-Let's install this package, typing the following command into your terminal.
-```
-npm install --save google-map
-```
-After you had installed this package, you can import it into your project.
-```javascript
-import {loader} from 'google-map'
-```
 ### Find your position coordinate
 Now, we find your position by using.
 ```javascript
@@ -21,7 +10,18 @@ geo5.onDetect((e) =>
 }
 let geo = geo5.GetPosition();
 ```
-With the result had found, we go to google map, and view your position on the map.
+### Using Google Map API
+With the result had found, we go to google map, and view your position on the map. For running this guide we need to setup the `google-map` package.
+
+Let's install this package, typing the following command into your terminal.
+```
+npm install --save google-map
+```
+After you had installed this package, you can import it into your project.
+```javascript
+import {loader} from 'google-map'
+```
+Config the new Google Map in your application.
 ```javascript
 const APIKey = "YOUR_API_KEY";
 const options = {};
@@ -77,3 +77,4 @@ geo5.onDetect((e) =>
 
 let geo = geo5.GetPosition();
 ```
+Nice day!
