@@ -11,7 +11,7 @@ geo5.onDetect((e) =>
 let geo = geo5.GetPosition();
 ```
 ### Using Google Map API
-With the result had found, we go to google map, and view your position on the map. For running this guide we need to setup the `google-map` package.
+With the result had found, we go to google map, and view your position on the map. Running this guide we need to setup the `google-map` package.
 
 Let's install this package, typing the following command into your terminal.
 ```
