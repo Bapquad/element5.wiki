@@ -1,4 +1,3 @@
-## Namespace `element5`
 > *Manipulating with DOM elements.*
 ### Parameters
 * `target:string` a selector string. If selected DOM elements isn't exist, it creates DOM elements.
