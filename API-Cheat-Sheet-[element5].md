@@ -1,6 +1,6 @@
 > *Manipulating with DOM elements.*
 ### Parameters
-* `target:string` a selector string. If selected DOM elements isn't exist, it creates DOM elements.
+* `selector:string` a selector string. If selected DOM elements isn't exist, it creates DOM elements.
 * `limit:number` number of DOM elements would be created. If selected DOM elements isn't exist, it creates DOM elements with this param. It is 10 value defaultly.
 ### Return
 Retrieves exist DOM elements or if it doesn't exist, creates and returns DOM elements.
@@ -13,6 +13,7 @@ let dom = $("#wrapper");
 // Print the dom
 console.log(dom);
 ```
+In above example, we use `#wrapper` string like as a selector of DOM element.
 ### Functions
 #### `Create`
 Create new a DOM element.
