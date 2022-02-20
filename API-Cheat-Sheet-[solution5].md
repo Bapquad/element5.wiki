@@ -1,1 +1,1 @@
-> **Note:** *This is the module for testing*
+> **Note:** *This is the module for testing.*
