@@ -1,6 +1,6 @@
-# Namespace `element5`
+## Namespace `element5`
 > *Manipulating with DOM elements.*
-## Parameters
+### Parameters
 * `target:string` a selector string. If selected DOM elements isn't exist, it creates DOM elements.
 * `limit:number` number of DOM elements would be created. If selected DOM elements isn't exist, it creates DOM elements with this param. It is 10 value defaultly.
 ### Return
