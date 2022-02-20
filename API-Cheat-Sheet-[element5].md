@@ -167,15 +167,3 @@ let dom = el.FirstChild();
 // Print the first child
 console.log(dom);
 ```
-
-
-
-## Namespace `style5`
-## Namespace `timeline5`
-## Namespace `motion5`
-## Namespace `media5`
-## Namespace `request5`
-## Namespace `bom5`
-## Namespace `store5`
-## Namespace `geo5`
-## Namespace `solution5`
