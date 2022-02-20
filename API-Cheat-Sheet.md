@@ -15,9 +15,8 @@ let dom = $("#wrapper");
 console.log(dom);
 ```
 ### Functions
-***
-#### Function `Create`
-`Create(selector:string)` - Create new a DOM element.
+#### `Create`
+Create new a DOM element.
 
 **Parameter**
 * `selector:string` - A description string in the element query format. *Required*
@@ -25,6 +24,7 @@ console.log(dom);
 **Return**
 
 Returns the DOM element.
+
 
 **Example**
 ```javascript
@@ -35,8 +35,9 @@ let header = $.create("div#header");
 // Print the created DOM
 console.log(header);
 ```
-#### Function `GetBody`
-`GetBody()` - Receives the body element.
+***
+#### `GetBody`
+Receives the body element.
 
 **Parameter**
 * Has no parameter.
@@ -54,8 +55,9 @@ let body = $.GetBody();
 // Print the body element
 console.log(body);
 ```
-#### Function `GetWindow`
-`GetWindow()` - Retrieves the window element.
+***
+#### `GetWindow`
+Retrieves the window element.
 
 **Parameter**
 * Has no parameter.
@@ -72,6 +74,54 @@ let wind = $.GetWindow();
 
 // Print the window object
 console.log(wind);
+```
+***
+#### `MountDevice`
+Mounts the media device specification which your apps implements with.
+
+**Parameter**
+* `description:object` - The description object describies the media device. Required
+
+**Return**
+
+Returns the device description object.
+
+**Example**
+```javascript
+import {element5 as $, bom5} from '@bapquad/element5'
+
+let mobile400 = $.MountDevice({
+  deviceOption: '',
+  deviceType: 'screen',
+  features: [ 'max-width:399px' ],
+  producted: false
+});
+mobile400.Effects("#ttl").css('background', 'red');
+```
+***
+#### `Extends`
+Allow extends to add more functions for DOM element. Note, it helps to extends, but it isn't help to override.
+
+**Parameter**
+* `extensions:object` - The list of extensions contains the mothods used to manipulate on the DOM elements. Required
+
+**Return**
+
+Returns the void value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+$.extends({
+  sayHello: function()
+  {
+    console.log( 'Hello! I'm an element.' )
+  }
+});
+let dom = $.create("header#header");
+
+dom.sayHello();
 ```
 
 
