@@ -23,7 +23,7 @@ Then, the node generates the package.json into your folder. Let's open it on you
 ```
 Save and close the *package.json* file.
 
-Next, you create the index.html file like as following.
+Next, you create the *index.html* file like as following.
 ```html
 <html>
 <body>
@@ -32,7 +32,7 @@ Next, you create the index.html file like as following.
 </body>
 </html>
 ```
-Next, you create the src folder, then create script file and save the file to src/app.js path.
+Next, you create the *src* folder, then create script file and save the file to *src/app.js* path.
 
 Now your project look like as following construct.
 * *`src`*
@@ -49,7 +49,7 @@ Next you run the project by using
 ```
 npm run dev
 ```
-The Parcel run your project at the default port that http://localhost:1234. Now you can open your application on the web browser.
+The Parcel run your project at the default port that *http://localhost:1234*. Now you can open your application on the web browser.
 
 ## Create the "Hello world" text
 For working with element5js, you would must be setup the element5 package to your project. Let's go.
@@ -60,7 +60,7 @@ In this guide, we would create a text on the blue screen.
 
 First step, we would like to set the background of the screen with blue color and the text color with white color.
 
-Open the *`src/app.js`* file and add the following code.
+Open the *src/app.js* file and add the following code.
 ```javascript
 import {element5 as $} from '@bapquad/element5'
 
