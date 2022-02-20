@@ -18,6 +18,7 @@ console.log(dom);
 ***
 #### Function `Create`
 `Create(selector:string)` - Create new a DOM element.
+
 **Parameter**
 * `selector:string` - A description string in the element query format. *Required*
 
@@ -38,12 +39,12 @@ console.log(header);
 
 
 
-# Namespace `style5`
-# Namespace `timeline5`
-# Namespace `motion5`
-# Namespace `media5`
-# Namespace `request5`
-# Namespace `bom5`
-# Namespace `store5`
-# Namespace `geo5`
-# Namespace `solution5`
+## Namespace `style5`
+## Namespace `timeline5`
+## Namespace `motion5`
+## Namespace `media5`
+## Namespace `request5`
+## Namespace `bom5`
+## Namespace `store5`
+## Namespace `geo5`
+## Namespace `solution5`
