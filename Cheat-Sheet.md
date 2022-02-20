@@ -18,9 +18,14 @@ console.log(dom);
 ***
 #### Function `Create`
 `Create(selector:string)` - Create new a DOM element.
-##### Return
+**Parameter**
+* `selector:string` - A description string in the element query format. *Required*
+
+**Return**
+
 Returns the DOM element.
-##### Example
+
+**Example**
 ```javascript
 import {element5 as $} from '@bapquad/element5'
 
