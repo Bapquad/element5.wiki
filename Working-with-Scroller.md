@@ -1,5 +1,5 @@
 [[Home]](https://github.com/Bapquad/element5/wiki/) > **Working with Scroller**
-> *This content we learn how work with a scroll in Element5JS API.*
+> *This content we learn how work with a scroller in Element5JS API.*
 ## Makes scroll animation
 *element5js* allow you create the scroller with an image.
 ```javascript
