@@ -2,11 +2,11 @@
 > *This content show you how to create new application with Element5JS API. And print the "Hello World" text into the page of application.*
 
 After you install the element5js, you can use it for your application.
-## Prerequirements
+### Prerequirements
 * Since the element5js use NodeJS technology, you must be setup the [NodeJS](https://nodejs.org).
 * The bundle more simple. We recommendation to use the [Parcel](http://parceljs.org). You can install it at [here](http://parceljs.org).
 
-## Create first application
+### Create first application
 
 Let's create the first application, you types the following command into your terminal for initializing the project.
 ```
@@ -51,7 +51,7 @@ npm run dev
 ```
 The Parcel run your project at the default port that *http://localhost:1234*. Now you can open your application on the web browser.
 
-## Create the "Hello world" text
+### Create the "Hello world" text
 For working with element5js, you would must be setup the element5 package to your project. Let's go.
 ```
 npm install --save @bapquad/element5
