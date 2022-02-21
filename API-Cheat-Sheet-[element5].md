@@ -188,3 +188,24 @@ let dom = el.Next();
 // Print the next element
 console.log(dom);
 ```
+***
+#### `Prev`
+Retrieves the previous sibling dom element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let dom = el.Prev();
+
+// Print the previous element
+console.log(dom);
+```
