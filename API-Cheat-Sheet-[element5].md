@@ -340,7 +340,7 @@ el.Css("background", "#fff");
 
 ***
 #### `AddContext`
-Add the context which this DOM element maybe inside the self style selector.
+Add the context which these DOM elements maybe inside the self style selector.
 
 **Parameter**
 * `context:string` - The string presents the context query. Required
