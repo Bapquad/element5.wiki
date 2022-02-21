@@ -335,3 +335,24 @@ let el = $("#wrapper .layout");
 el.Css("color", "#000");
 el.Css("background", "#fff");
 ```
+
+
+
+***
+#### `AddContext`
+Add the context which this DOM element maybe inside the self style selector.
+
+**Parameter**
+* `context:string` - The string presents the context query. Required
+
+**Return**
+
+Returns the self DOM element(s).
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.AddContext(".container");
+```
