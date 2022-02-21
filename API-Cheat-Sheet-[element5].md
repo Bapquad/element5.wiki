@@ -209,3 +209,129 @@ let dom = el.Prev();
 // Print the previous element
 console.log(dom);
 ```
+***
+#### `Parent`
+Retrieves the result parent DOM element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let dom = el.Parent();
+
+// Print the parent element
+console.log(dom);
+```
+***
+#### `Parents`
+Finds the parent DOM element described by selector.
+
+**Parameter**
+* `selector:string` - A selector string for searching. Required
+
+**Return**
+
+Returns the DOM element(s).
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $(".item");
+let dom = el.Parents("#list");
+
+// Print the dom element
+console.log(dom);
+```
+***
+### Style Modifiers
+Making stylesheet with DOM element.
+#### `css`
+Set css to DOM elements.
+
+**Parameter**
+* `styles:object` - The object holds style. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper .layout");
+el.css({
+  color: "#000",
+  background: "#fff"
+});
+```
+***
+#### `css`
+Set css to DOM elements with key and value of style property.
+
+**Parameters**
+* `property:string` - The name of style property. Required
+* `value:string` - The value of style property. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper .layout");
+el.css("color", "#000");
+el.css("background", "#fff");
+```
+***
+#### `Css`
+Set the css to company of DOM elements.
+
+**Parameter**
+* `styles:object` - The object holds style. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper .layout");
+el.Css({
+  color: "#000",
+  background: "#fff"
+});
+```
+***
+#### `Css`
+Set the css to company of DOM elements with key and value of style property.
+
+**Parameters**
+* `property:string` - The name of style property. Required
+* `value:string` - The value of style property. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper .layout");
+el.Css("color", "#000");
+el.Css("background", "#fff");
+```
