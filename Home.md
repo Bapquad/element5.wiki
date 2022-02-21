@@ -24,7 +24,7 @@ npm install --save @bapquad/element5
 * *[Playing the Stream](https://github.com/bapquad)*
 
 ## Modules whose be in element5js
-* `element5` - Manipulating with DOM elements
+* [`element5`](https://github.com/bapquad) - Manipulating with DOM elements
 * `style5` - Manipulating with the stylesheets
 * `timeline5` - Create new timeline for animation
 * `motion5` - Create anime elements
