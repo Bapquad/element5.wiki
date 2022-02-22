@@ -471,3 +471,52 @@ import {element5 as $} from '@bapquad/element5'
 let el = $("#wrapper");
 el.Toggle();
 ```
+***
+### Media Modifiers
+Making style with media screen limit.
+#### `onMedia`
+Mounts the style to device.
+
+**Parameter**
+* `media:object` - The device description object which you wants to mount the css into. Required
+
+**Return**
+
+Returns the style rule.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+let mobile400 = $.MountDevice({
+  deviceOption: '',
+  deviceType: 'screen',
+  features: [ 'max-width:399px' ],
+  producted: false
+});
+let el = $("#wrapper");
+el.onMedia(mobile400).css({background: "#333"});
+```
+***
+#### `onDevice`
+Mounts the style to device.
+
+**Parameter**
+* `device:object` - The device description object which you wants to mount the css into. Required
+
+**Return**
+
+Returns the style rule.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+let mobile400 = $.MountDevice({
+  deviceOption: '',
+  deviceType: 'screen',
+  features: [ 'max-width:399px' ],
+  producted: false
+});
+let el = $("#wrapper");
+el.onDevice(mobile400).css({background: "#333"});
+```
+***
