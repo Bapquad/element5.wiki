@@ -594,3 +594,338 @@ let el = $("#wrapper");
 el.RemoveClass("darken");
 ```
 ***
+#### `HasClass`
+Checks a DOM element is whether has or not a class name.
+
+**Parameter**
+* `className:string` - The class name. Required
+
+**Return**
+
+Returns the boolean value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/carem'
+
+let el = $("#wrapper");
+console.log(el.HasClass("layout"));
+```
+***
+#### `SetId`
+Set the value to the `id` attribute of DOM element.
+
+**Parameter**
+* `id:string` - The `id` string. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#container");
+el.SetId("main");
+```
+***
+#### `HasId`
+Checks DOM element is whether has or not the id.
+
+**Parameter**
+* `id:string` - The `id` string. Required
+
+**Return**
+
+Returns the boolean value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+console.log(el.HasId("wrapper"));
+```
+***
+#### `Remove`
+Removes the DOM element from the document.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the deleted DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let items = $(".items");
+items.forEach((el, id) => {
+  el.Remove();
+});
+```
+***
+#### `Html`
+Inserts the HTML string to DOM element.
+
+**Parameter**
+* `html:string` - The needle html string. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.Html("<p>Hello world</p>");
+```
+***
+#### `Empty`
+Clear the children elements be inside the DOM element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.Empty();
+```
+***
+#### `SetText`
+Inserts the text string to DOM element.
+
+**Parameter**
+* `text:string` - The inserted text string. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.SetText("Hello world");
+```
+***
+#### `Text`
+Inserts the text string to DOM element.
+
+**Parameter**
+* `text:string` - The inserted text string. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.Text("Hello world");
+```
+***
+#### `Prepend`
+Prepends the element to before first children DOM element.
+
+**Parameter**
+* `element:DOM` - The desired DOM element to prepend. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let header = $.create("header#header");
+
+// Prepend the header
+el.Prepend(header);
+```
+***
+#### `Equip`
+Appends the DOM element to after the last children of the self DOM element.
+
+**Parameter**
+* `element:DOM` - The desired DOM element equips. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let header = $.create("header#header");
+
+el.Equip(header);
+```
+***
+#### `EquipBy`
+Appends the self DOM element to another DOM element.
+
+**Parameter**
+* `element:DOM` - The desired DOM element appends this DOM element. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let header = $.create("header#header");
+
+header.EquipBy(el);
+```
+***
+#### `EquipEvent`
+Fires when a DOM element added or removed another DOM element.
+
+**Parameter**
+* `addCallback:function` - The callback function called when DOM element inserted. Required
+* `removeCallback:function` - The callback function called when the DOM element removed. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let top = $.create("h2[id=top]");
+let head = $("#header");
+head.EquipEvent(function(e)
+{
+  console.log("A DOM inserted");
+},
+function( e )
+{
+  console.log("A DOM removed");
+});
+top.EquipedBy(head);
+```
+***
+#### `EquipBefore`
+Equips the self DOM element to before the another DOM element.
+
+**Parameter**
+* `element:DOM` - The DOM element. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let top = $.create("h2[id=top]");
+let head = $("#header");
+
+top.EquipBefore(head);
+```
+***
+#### `EquipAfter`
+Equips the self DOM element to after the another DOM element.
+
+**Parameter**
+* `element:DOM` - The DOM element. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let top = $.create("h2[id=top]");
+let head = $("#header");
+
+top.EquipAfter(head);
+```
+***
+#### `Clone`
+Duplicates the DOM element.
+
+**Parameter**
+* `deep:boolean` - The boolean value for deep. Default it be true value.
+
+**Return**
+
+Returns the cloned DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let top = $.create("h2[id=top]");
+let topDup = top.Clone();
+
+console.log(topDup);
+```
+***
+#### `Add`
+Appends the DOM element to after the last children of the self DOM element.
+
+**Parameter**
+* `element:DOM` - The desired DOM element appends. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let header = $.create("header#header");
+
+el.Add(header);
+```
+***
+#### `AddedBy`
+Appends the self DOM element to another DOM element.
+
+**Parameter**
+* `element:DOM` - The desired DOM element which this DOM appends to. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let header = $.create("header#header");
+
+header.AddedBy(el);
+```
+***
