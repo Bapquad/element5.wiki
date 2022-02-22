@@ -520,3 +520,77 @@ let el = $("#wrapper");
 el.onDevice(mobile400).css({background: "#333"});
 ```
 ***
+### DOM Modifiers
+Manipulating the DOM elements.
+#### `AddClass`
+Add to the DOM element with a class name.
+
+**Parameter**
+* `className:string` - The class name. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.AddClass("layout");
+```
+***
+#### `PushClass`
+Push a class name to the list of classes of DOM element.
+
+**Parameter**
+* `className:string` - The class name. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.PushClass("layout");
+```
+***
+#### `ShiftClass`
+Shifts a class name from the list of classes of DOM element.
+
+**Parameter**
+* `className:string` - The class name. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.ShiftClass("layout");
+```
+***
+#### `RemoveClass`
+Removes a class name from DOM element.
+
+**Parameter**
+* `className:string` - The class name. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.RemoveClass("darken");
+```
+***
