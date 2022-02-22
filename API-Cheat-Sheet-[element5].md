@@ -4,6 +4,13 @@
 * `limit:number` number of DOM elements would be created. If selected DOM elements isn't exist, it creates DOM elements with this param. It is 10 value defaultly.
 ### Return
 Retrieves exist DOM elements or if it doesn't exist, creates and returns DOM elements.
+
+**Note** When use the element5 for collecting the DOM elements, you can use selector with three following cases
+1. Using with class selector (Ex: `".className"`), It's return the list of DOM elements. If It has one selected element only, it's return a DOM element.
+2. Using with tag selector (Ex: `"li"`), It's return the list of DOM elements too. If It has one selected element only, it's return a DOM element.
+3. Using with id selector (Ex: `"#wrapper"`), It's return the DOM element.
+
+With the returned list, you can use these elements like as an array with native Javascript. If you retrieved the returned DOM element, use can use this element like as an DOM element with native Javascript.
 ### Example
 ```javascript
 import {element5 as $} from '@bapquad/element5'
@@ -168,6 +175,27 @@ let dom = el.FirstChild();
 console.log(dom);
 ```
 ***
+#### `LastChild`
+Finds the last children element of DOM element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the DOM element(s).
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+let dom = el.LastChild();
+
+// Print the last child
+console.log(dom);
+```
+***
 #### `Next`
 Retrieves the next sibling DOM element.
 
@@ -246,7 +274,7 @@ Returns the DOM element(s).
 import {element5 as $} from '@bapquad/element5'
 
 let el = $(".item");
-let dom = el.Parents("#list");
+let dom = el[0].Parents("#list");
 
 // Print the dom element
 console.log(dom);
@@ -335,9 +363,6 @@ let el = $("#wrapper .layout");
 el.Css("color", "#000");
 el.Css("background", "#fff");
 ```
-
-
-
 ***
 #### `AddContext`
 Add the context which these DOM elements maybe inside the self style selector.
@@ -355,4 +380,94 @@ import {element5 as $} from '@bapquad/element5'
 
 let el = $("#wrapper");
 el.AddContext(".container");
+```
+***
+#### `Show`
+Shows the DOM element.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.Show();
+```
+***
+#### `IsShow`
+Checking the DOM element is whether show or not.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the boolean value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+console.log(el.IsShow());
+```
+***
+#### `Hide`
+Hides the DOM elements.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.Hide();
+```
+***
+#### `IsHide`
+Checking the DOM element is whether hide or not.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the boolean value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+console.log(el.IsHide());
+```
+***
+#### `Toggle`
+Toggles the DOM element between show and hide.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.Toggle();
 ```
