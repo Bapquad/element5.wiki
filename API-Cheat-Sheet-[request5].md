@@ -1,4 +1,5 @@
 > *Manipulating the AJAX requests.*
+
 For working with request5, you need to import the `request5` module from package.
 ```javascript
 import {request5} from '@bapquad/element5'
