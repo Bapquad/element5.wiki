@@ -168,9 +168,13 @@ Returns the self `Camera` instance.
 ```javascript
 import {element5 as $, media5} from '@bapquad/element5'
 
-let camera = media5.StartCamera();
+let video = $.Create("video#camera");
+let camera = media5.StartCamera(video, 320, 240, (devices) => {
+  console.log(devices.length);
+});
 
-next.on("click", () => {
+
+$('button#next').on("click", () => {
   camera.nextCamera();
 });
 ```
