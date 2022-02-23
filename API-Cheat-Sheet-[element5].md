@@ -929,3 +929,33 @@ let header = $.create("header#header");
 header.AddedBy(el);
 ```
 ***
+### DOMLoader Modifiers
+Loading any external file into your application.
+#### `includeHTML`
+Includes a html resource to page.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+
+We have a *`index.html`* file with the following code.
+```html
+<!-- file: index.html -->
+...
+<nav id="nav" w3-include-html="nav.html"></nav>
+...
+```
+With the *`script.js`* file, we use this modifier to include the *`nav.html`* into the page like as following.
+```javascript
+// file: script.js
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.includeHTML()
+```
+***
