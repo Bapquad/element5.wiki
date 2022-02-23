@@ -1,7 +1,7 @@
 > *Manipulating with DOM elements.*
 ### Parameters
 * `selector:string` a selector string. If selected DOM elements isn't exist, it creates DOM elements.
-* `limit:number` number of DOM elements would be created. If selected DOM elements isn't exist, it creates DOM elements with this param. It is 10 value defaultly.
+* `limit:number` number of DOM elements would be created. If selected DOM elements isn't exist, it creates DOM elements with this param. It is 10 value default.
 ### Return
 Retrieves exist DOM elements or if it doesn't exist, creates and returns DOM elements.
 
