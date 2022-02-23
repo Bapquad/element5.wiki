@@ -1579,3 +1579,182 @@ paragraph.attr({
 });
 ```
 ***
+### UIX Modifiers
+Manipulation with User Interface Experiences.
+#### `Draggable`
+Enables the DOM element to draggable element.
+
+**Parameter**
+* `home:boolean` - The flag specifies the drag mode to free position or return to holder position when the drag method has done.
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.Draggable(false);
+```
+***
+#### `EnterFullscreen`
+Sets the DOM element in the fullscreen mode. If `targetElement` is `undefined` value, it would be applied to the self DOM element, and it would be applied to `targetElement` else.
+
+**Parameter**
+* `target:DOM` - A DOM element. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.EnterFullscreen();
+```
+***
+#### `EscapeFullscreen`
+Sets the DOM element escape from the fullscreen mode. If `targetElement` is `undefined` value, it would be applied to the self DOM element, and it would be applied to `targetElement` else.
+
+**Parameter**
+* `target:DOM` - A DOM element. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.EscapeFullscreen();
+```
+***
+#### `ToggleFullscreen`
+Sets the DOM element enter in or escape from the fullscreen mode. If `targetElement` is `undefined` value, it would be applied to the self DOM element, and it would applied to `targetElement` else.
+
+**Parameter**
+* `target:DOM` - A DOM element. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let el = $("#wrapper");
+el.ToggleFullscreen();
+```
+***
+#### `onDragStart`
+Fires the event when the drag started.
+
+**Parameter**
+* `handle:function` - The handle function is excuted when the event fires. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.onDragStart(function(e)
+{
+  e.preventDefault();
+});
+```
+***
+#### `onDragOver`
+Fires the event when the drag over.
+
+**Parameter**
+* `handle:function` - The handle function is excuted when the event fires. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.onDragOver(function(e)
+{
+  e.preventDetault();
+});
+```
+***
+#### `onDragEnd`
+Fires the event when the drag end. User mouse up or end touch on the screen.
+
+**Parameter**
+* `handle:function` - The handle function is excuted when the event fires. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.onDragEnd(function(e)
+{
+  e.preventDefault();
+});
+```
+***
+#### `Droppable`
+Enables a DOM element become to a droppable element.
+
+**Parameter**
+* `handle:function` - The handle function is excuted when the event fires. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.Droppable(function(e)
+{
+  e.preventDefault();
+});
+```
+***
+#### `onDrop`
+Enables a DOM element become to a droppable element.
+
+**Parameter**
+* `handle:function` - The handle function is excuted when the event fires. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.onDrop(function(e)
+{
+  e.preventDefault();
+});
+```
+***
