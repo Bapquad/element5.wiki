@@ -959,3 +959,141 @@ let nav = $("#nav");
 nav.includeHTML()
 ```
 ***
+### Animation Modifiers
+Manipulating the animation with DOM element.
+#### `EffectedBy`
+Apply the animation to DOM element.
+
+**Parameter**
+* `timeline:object` - The anime timeline object. Required
+* `duration:number` - The duration of the animation. Optional
+* `delay:number` - The delay time of the animation. Optional
+* `easy:string` - The string specify how the animation play. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $, timeline5} from '@bapquad/element5'
+
+let anime = timeline5.create({
+  name: 'leftToRight', 
+  keyframes:[
+    {time: '0',   style: { transform: 'translateX(-100%)' }},
+    {time: '100', style: { transform: 'translateX(0%)' }},
+  ]
+});
+let top = $("h2");
+
+top.EffectedBy(anime, 2000, 0, 'linear');
+```
+***
+#### `Animation`
+Apply the animation to DOM element.
+
+**Parameter**
+* `timeline:object` - The anime timeline object. Required
+* `duration:number` - The duration of the animation. Optional
+* `delay:number` - The delay time of the animation. Optional
+* `easy:string` - The string specify how the animation play. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $, timeline5} from '@bapquad/element5'
+
+let anime = timeline5.create({
+  name: 'leftToRight', 
+  keyframes:[
+    {time: '0',   style: { transform: 'translateX(-100%)' }},
+    {time: '100', style: { transform: 'translateX(0%)' }},
+  ]
+});
+let top = $("h2");
+
+top.Animation(anime, 2000, 0, 'linear');
+```
+***
+#### `Run`
+Apply the animation to DOM element.
+
+**Parameter**
+* `timeline:object` - The anime timeline object. Required
+* `duration:number` - The duration of the animation. Optional
+* `delay:number` - The delay time of the animation. Optional
+* `easy:string` - The string specify how the animation play. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $, timeline5} from '@bapquad/element5'
+
+let anime = timeline5.create({
+  name: 'leftToRight', 
+  keyframes:[
+    {time: '0',   style: { transform: 'translateX(-100%)' }},
+    {time: '100', style: { transform: 'translateX(0%)' }},
+  ]
+});
+let top = $("h2");
+
+top.Run(anime, 2000, 0, 'linear');
+```
+***
+#### `Play`
+Apply the animation to DOM element.
+
+**Parameter**
+* `timeline:object` - The anime timeline object. Required
+* `duration:number` - The duration of the animation. Optional
+* `delay:number` - The delay time of the animation. Optional
+* `easy:string` - The string specify how the animation play. Optional
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $, timeline5} from '@bapquad/element5'
+
+let anime = timeline5.create({
+  name: 'leftToRight', 
+  keyframes:[
+    {time: '0',   style: { transform: 'translateX(-100%)' }},
+    {time: '100', style: { transform: 'translateX(0%)' }},
+  ]
+});
+let top = $("h2");
+
+top.Play(anime, 2000, 0, 'linear');
+```
+***
+#### `Motion`
+Use to assign the animation with motions like as sprite or scroller.
+
+**Parameter**
+* `anime:object` - The desired anime object. Required
+
+**Return**
+
+Returns the DOM element.
+
+**Example**
+```javascript
+import {element5 as $, motion5} from '@bapquad/element5'
+
+let number = motion5.Sprite(100, 100, "number.png");
+let player = $.create("p#player").motion(number);
+
+$.GetBody().add(player);
+```
+***
