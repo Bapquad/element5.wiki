@@ -1097,3 +1097,485 @@ let player = $.create("p#player").motion(number);
 $.GetBody().add(player);
 ```
 ***
+### Data Modifiers
+Manipulating the DOM's data.
+#### `JSonString`
+Converts the object to JSON string.
+
+**Parameter**
+* `json:object` - The object which would be converted to JSON string. Required
+
+**Return**
+
+Returns the JSON string.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("h2");
+let dataStr = nav.JSonString({ 
+  width: '320', 
+  height: '240' 
+});
+```
+***
+#### `ParseJSON`
+Converts the JSON string to an object.
+
+**Parameter**
+* `value:string` - The desired json string wanted to convert. Required
+
+**Return**
+
+Returns the JSON object.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("h2");
+let dataStr = nav.JSonString({
+  width: '320', 
+  height: '240' 
+});
+let data = nav.ParseJSON(dataStr);
+```
+***
+#### `AddData`
+Adds data to DOM element.
+
+**Parameter**
+* `name:string` - The key name of data. Required
+* `value:string` - The value of data. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddData("username", "Philips Trevor");
+```
+***
+#### `SetData`
+Sets data to DOM element.
+
+**Parameter**
+* `name:string` - The key name of data. Required
+* `value:string` - The value of data. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.SetData("username", "Philips Trevor");
+```
+***
+#### `GetData`
+Retrieves the data from a DOM element.
+
+**Parameter**
+* `name:string` - The key name of data. Required
+
+**Return**
+
+Returns the data value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.SetData("username", "Philips Trevor");
+
+// Print the data value
+console.log(nav.GetData("username"));
+```
+***
+#### `DeleteData`
+Deletes data from a DOM element.
+
+**Parameter**
+* `name:string` - The deleted data name. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.SetData("username", "Philips Trevor");
+nav.DeleteData("username")
+
+// Print the data value
+console.log(nav.GetData("username"));
+```
+***
+#### `SetBackData`
+Set data to DOM element by using DOM attribute has the `data-` prefix.
+
+**Parameter**
+* `name:string` - The key name of data. Required
+* `value:string` - The value of data. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.SetBackData("role", "Navigation");
+```
+***
+#### `GetBackData`
+Retrieves the data from the DOM element with the DOM attribute has the `data-` prefix.
+
+**Parameter**
+* `name:string` - The key name of data. Required
+
+**Return**
+
+Returns the data value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.SetBackData("role", "Navigation");
+
+// Print the data value
+console.log(nav.GetBackData("role"));
+```
+***
+#### `SetProperty`
+Sets a property member to DOM element.
+
+**Parameter**
+* `name:string` - The name of needle property. Required
+* `value:string` - The value of needle property. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.SetProperty("role", "Navigation");
+```
+***
+#### `AddProperty`
+Adds a property member to DOM element.
+
+**Parameter**
+* `name:string` - The name of needle property. Required
+* `value:string` - The value of needle property. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddProperty("role", "Navigation");
+```
+***
+#### `ModifyProperty`
+Modifies property member of DOM element.
+
+**Parameter**
+* `name:string` - The name of needle property. Required
+* `value:string` - The value of needle property. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddProperty("role", "Navigation");
+nav.ModifyProperty("role", "Main Menu");
+```
+***
+#### `GetRestorePropertyValue`
+Retrieves the value of property member when changed by `ModifyProperty` method.
+
+**Parameter**
+* `name:string` - The name of needle property. Required
+
+**Return**
+
+Returns the property value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddProperty("role", "Navigation");
+nav.ModifyProperty("role", "Main Menu");
+
+// Print the property value
+console.log(nav.GetRestorePropertyValue("role"));
+```
+***
+#### `HasProperty`
+Checks the DOM element is whether has or not a property member in the DOM element.
+
+**Parameter**
+* `name:string` - The name of needle property. Required
+
+**Return**
+
+Returns the boolean value.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddProperty("role", "Navigation");
+
+// Print the property checking
+console.log(nav.HasProperty("role"));
+```
+***
+#### `RemoveProperty`
+Removes a property member from the DOM element.
+
+**Parameter**
+* `name:string` - The name of property is deleted. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddProperty("role", "Navigation");
+nav.RemoveProperty("role");
+
+// Print the property checking
+console.log(nav.HasProperty("role"));
+```
+***
+#### `AddMethod`
+Adds a method function to DOM element.
+
+**Parameter**
+* `name:string` - The name of method. Required
+* `arguments:list` - The list of arguments. Oprional
+* `body:string` - The body of method. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddMethod("getRole", 'return "Navigation";' );
+
+// Print the result
+console.log(nav.getRole());
+```
+***
+#### `AddFunction`
+Adds a method function to DOM element.
+
+**Parameter**
+* `name:string` - The name of function. Required
+* `arguments:list` - The list of arguments. Oprional
+* `body:string` - The body of function. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddFunction("getRole", 'return "Navigation";' );
+
+// Print the result
+console.log(nav.getRole());
+```
+***
+#### `AddEvent`
+Adds an event handle to DOM element.
+
+**Parameter**
+* `eventType:string` - The type of event. Required
+* `callback:function` - The callback function called when the event fires. Required
+* `useCapture:boolean` - A Boolean indicating whether events of this type will be dispatched to the registered listener before being dispatched to any EventTarget beneath it in the DOM tree
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element'
+
+let nav = $("#nav");
+nav.AddEvent("click", function(e)
+{
+  e.preventDefault();
+});
+```
+***
+#### `FireEvent`
+Trigges an event handle to DOM element.
+
+**Parameter**
+* `eventType:string` - The event type will be trigged. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let nav = $("#nav");
+nav.AddEvent("click", function(e)
+{
+  e.preventDefault();
+});
+
+// Trigge the event handle
+nav.FireEvent("click");
+```
+***
+#### `RemoveEvent`
+Removes an event handle from the DOM element.
+
+**Parameter**
+* `eventType:string` - The event type is removed. Required
+* `name:function` - The name of function is removed. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+function play() 
+{
+  console.log("click! me");
+}
+
+$("button#play").addEvent("click", play, false);
+$("button#play").removeEvent("click", play);
+```
+***
+#### `On`
+Adds an event handle to DOM element.
+
+**Parameter**
+* `eventType:string` - The type of event. Required
+* `callback:function` - The callback function called when the event fires. Required
+* `useCapture:boolean` - A Boolean indicating whether events of this type will be dispatched to the registered listener before being dispatched to any EventTarget beneath it in the DOM tree
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element'
+
+let nav = $("#nav");
+nav.On("click", function(e)
+{
+  e.preventDefault();
+});
+```
+***
+#### `Off`
+Removes an event handle from the DOM element.
+
+**Parameter**
+* `eventType:string` - The event type is removed. Required
+* `name:function` - The name of function is removed. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+function play() 
+{
+  console.log("click! me");
+}
+
+$("button#play").on("click", play, false);
+$("button#play").off("click", play);
+```
+***
+#### `Attr`
+Adds a HTML attribute into the DOM element.
+
+**Parameter**
+* `params:list` - The list of parameters. Required
+
+**Return**
+
+Return the self DOM element.
+
+**Example**
+
+You can use pair of name and value syntax. By example
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let paragraph = $.create("p");
+paragraph.attr("id", "newLine");
+```
+Or you can use the options object syntax.
+```javascript
+import {element5 as $} from '@bapquad/element5'
+
+let paragraph = $.create("p");
+paragraph.attr({
+  "id": "newLine", 
+});
+```
+***
