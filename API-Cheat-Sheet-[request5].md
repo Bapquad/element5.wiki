@@ -429,3 +429,31 @@ xhr.onTimeout(function(e)
 // Print the XHR object
 console.log(xhr);
 ```
+***
+### Data Modifiers
+Manipulating the loaded data.
+#### `ReadVariables`
+Reads data from a plain text.
+
+**Parameter**
+* `text:string` - The plain text. Optional
+
+**Return**
+
+Returns the result data.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let xhr = request5.LoadVariables("http://examples.com/variables.txt");
+xhr.onLoad(function(e)
+{
+  // read data;
+  let data = e.target.ReadVariables();
+
+  // print the result data
+  console.log(data);
+});
+```
+***
