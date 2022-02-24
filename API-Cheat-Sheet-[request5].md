@@ -457,3 +457,99 @@ xhr.onLoad(function(e)
 });
 ```
 ***
+#### `ParseJSON`
+Reads data from a JSON string.
+
+**Parameter**
+* `json:string` - The JSON string. Optional
+
+**Return**
+
+Returns the result data.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let xhr = request5.LoadVariables("http://examples.com/variables.json");
+xhr.onLoad(function(e)
+{
+  // read data;
+  let data = event.target.ParseJSON();
+
+  // print the result data
+  console.log(data);
+});
+```
+***
+#### `ReadJSON`
+Reads data from a JSON string.
+
+**Parameter**
+* `json:string` - The JSON string. Optional
+
+**Return**
+
+Returns the result data.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let xhr = request5.LoadVariables("http://examples.com/variables.json");
+xhr.onLoad(function(e)
+{
+  // read data;
+  let data = event.target.ReadJSON();
+
+  // print the result data
+  console.log(data);
+});
+```
+***
+### Socket Modifiers
+Manipulating the web socket client.
+#### `Remove`
+Removes a message event handle.
+
+**Parameter**
+* `message:function` - The event handle. Required
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+function message(e) 
+{
+  console.log(e.data);
+}
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onMessage(message);
+wsc.Remove(message);
+```
+***
+#### `Get`
+Gets the message data when websocket send a message.
+
+**Parameter**
+* `callback:function` - The callback function which gets the data. Required
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.Get((data) => {
+  console.log("Received: " + data);
+});
+```
+***
