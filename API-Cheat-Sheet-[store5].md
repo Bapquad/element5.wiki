@@ -574,3 +574,393 @@ store.success = (e) =>
 }
 ```
 ***
+#### `keyPath`
+[Read Only] The key path of this object store. If this attribute is null, the application must provide a key for each modification operation.
+
+**Value**
+
+The any value.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores").keyPath);
+}
+```
+***
+#### `name`
+The name property of the `IDBObjectStore` interface indicates the name of this object store.
+
+**Value**
+
+A `DOMString` containing the object store's name.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores").name);
+}
+```
+***
+#### `transaction`
+[Read Only] The transaction read-only property of the `IDBObjectStore` interface returns the transaction object to which this object store belongs.
+
+**Value**
+
+An `IDBTransaction` object.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores").transaction);
+}
+```
+***
+#### `add`
+An `IDBRequest` object on which subsequent events related to this operation are fired.
+
+**Parameter**
+* `value:object` - The desired data object. Required
+
+**Return**
+
+Returns an `IDBRequest` object on which subsequent events related to this operation are fired.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores"));
+  let item = {
+    playerName: "Walk dog", 
+    playerBirth: "02/09/1987"
+  };
+  store.database.Table("scores").add(item); 
+}
+```
+***
+#### `clear`
+Creates and immediately returns an `IDBRequest` object, and clears this object store in a separate thread. This is for deleting all the current data out of an object store.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns an `IDBRequest` object on which subsequent events related to this operation are fired.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores"));
+  let item = {
+    playerName: "Walk dog", 
+    playerBirth: "02/09/1987"
+  };
+  store.database.Table("scores").clear(); 
+}
+```
+***
+#### `count`
+Returns an `IDBRequest` object, and, in a separate thread, returns the total number of records that match the provided key or `IDBKeyRange`. If no arguments are provided, it returns the total number of records in the store.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns an `IDBRequest` object on which subsequent events related to this operation are fired.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  let request = store.database.Table("scores").count(); 
+  request.onsuccess = function() {
+    console.log(request.result);
+  }
+}
+```
+***
+#### `delete`
+Deletes the specified record or records.
+
+**Parameter**
+* `key:any` - The key object record. Required
+
+**Return**
+
+Returns an `IDBRequest` object on which subsequent events related to this operation are fired. The request.result attribute is set to `undefined`.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores"));
+  let item = {
+    playerName: "Walk dog", 
+    playerBirth: "02/09/1987"
+  };
+  store.database.Table("scores").add(item); 
+  store.database.Table("scores").delete(1);
+}
+```
+***
+#### `get`
+Returns an `IDBRequest` object, and, in a separate thread, returns the object store selected by the specified key. This is for retrieving specific records from an object store.
+
+**Parameter**
+* `key:any` - The key object record. Required
+
+**Return**
+
+Returns an `IDBRequest` object on which subsequent events related to this operation are fired.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores"));
+  let item = {
+    playerName: "Walk dog", 
+    playerBirth: "02/09/1987"
+  };
+  store.database.Table("scores").add(item); 
+  let request = store.database.Table("scores").get(1); 
+  request.onsuccess = function() 
+  {
+    let record = request.result;
+    console.log(item, record);
+  }
+}
+```
+***
+#### `getAll`
+Retrieves all records in object store.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns an `IDBRequest` object on which subsequent events related to this operation are fired.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores"));
+  let item = {
+    playerName: "Walk dog", 
+    playerBirth: "02/09/1987"
+  };
+  store.database.Table("scores").add(item); 
+  let request = store.database.Table("scores").getAll(); 
+  request.onsuccess = function() 
+  {
+    let records = request.result;
+    console.log(item, records);
+  }
+}
+```
+***
+#### `update`
+Updates a given record in a database, or inserts a new record if the given item does not already exist.
+
+**Parameter**
+* `data:object` - The update data. Required
+* `key:number` - The key of primary key. Required
+* `success:callback` - The callback function called when the data had been updated. Optional.
+
+
+**Return**
+
+Returns an `IDBObjectStore` object.
+
+**Example**
+```javascript
+import {store5} from '@bapquad/element5'
+
+var store = store5.Open("indexed_db", "program", 1);
+store.Schema({
+  name: "scores",
+  primaryKey: "id",
+  active: true, 
+  autoIncrement: true, 
+  fields: [
+    {
+      name: "score",
+      data: ["playerName", "score"],
+      type: {"unique" : true}
+    },
+  ],
+});
+
+store.success = (e) => 
+{
+  console.log(store.database.Table("scores"));
+  let item = {
+    playerName: "Walk dog", 
+    playerBirth: "02/09/1987"
+  };
+  store.database.Table("scores").add(item); 
+  store.database.Table("scores").update({playerName: "Walk dog"}, 1); 
+}
+```
