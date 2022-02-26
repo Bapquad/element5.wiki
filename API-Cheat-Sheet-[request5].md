@@ -553,3 +553,127 @@ wsc.Get((data) => {
 });
 ```
 ***
+#### `Post`
+Post data to websocket server.
+
+**Parameter**
+* `data:any` - The send data. Required
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onOpen((event) => {
+  wsc.Post("Hi! WebSocket server");
+});
+```
+***
+#### `Close`
+Close the connection to websocket server.
+
+**Parameter**
+* Has no parameter.
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onClose((event) => {
+  console.log("The connection to websocket had closed");
+});
+wsc.Close();
+```
+***
+#### `onOpen`
+Fires the callback function when the request open completely a websocket server.
+
+**Parameter**
+* `callback:function` - The callback function is called when the event occurs. Required
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onOpen((event) => {
+  console.log("Completely Connected");
+});
+```
+***
+#### `onMessage`
+Fires the callback function when the request receives new message from websocket server.
+
+**Parameter**
+* `callback:function` - The callback function is called when the event occurs. Required
+
+**Note**: This event can add more `message` events.
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onMessage((event) => {
+  console.log(event.data);
+});
+```
+***
+#### `onError`
+Fires the callback function when an error occurs on the websocket server.
+
+**Parameter**
+* `callback:function` - The callback function is called when the event occurs. Required
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onError((event) => {
+  console.error("WebSocket error observed:", event);
+});
+```
+***
+#### `onClose`
+Fires the callback function when the request close a connection from websocket server.
+
+**Parameter**
+* `callback:function` - The callback function is called when the event occurs. Required
+
+**Return**
+
+Returns the self `SocketModifier` instance.
+
+**Example**
+```javascript
+import {request5} from '@bapquad/element5'
+
+let wsc = request5.OpenSocket("ws://localhost:4000");
+wsc.onClose((event) => {
+  console.log("The connection had closed");
+});
+wsc.Close();
+```
+***
