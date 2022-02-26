@@ -471,6 +471,27 @@ else
 }
 ```
 ***
+#### `IsTablet`
+Receives the boolean value tests whether the device is tablet or not.
+
+**Value**
+
+A Boolean value.
+
+**Example**
+```javascript
+import {bom5} from '@bapquad/element5'
+
+if(bom5.Device.IsTablet) 
+{
+  console.log("The device is tablet");
+}
+else 
+{
+  console.log("The device isn't tablet");
+}
+```
+***
 #### `IsMobile`
 Receives the boolean value tests whether the device is mobile or not.
 
