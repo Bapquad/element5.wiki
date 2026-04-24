@@ -1550,6 +1550,31 @@ $("button#play").on("click", play, false);
 $("button#play").off("click", play);
 ```
 ***
+#### `Hover`
+Adds an hover mouse event to DOM element.
+
+**Parameter**
+* `handleIn:function` - The callback function called when the mouse enter the DOM element. Required
+* `handleOut:function` - The callback function called when the mouse leave the DOM element. Required
+
+**Return**
+
+Returns the self DOM element.
+
+**Example**
+```javascript
+import {element5 as $} from '@bapquad/element'
+
+let nav = $("#nav");
+nav.Hover(function(e)
+{
+  e.preventDefault();
+}, function(e)
+{
+  e.preventDefault();
+});
+```
+***
 #### `Attr`
 Adds a HTML attribute into the DOM element.
 
